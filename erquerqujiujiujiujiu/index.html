@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区九九_九九二区社区指南_二区九九生活资讯</title>
+<meta name="description" content="二区二区九九官方站点，提供九九二区社区指南、生活服务资讯与活动速览，内容真实可查，助你快速了解二区九九日常所需。">
+<meta name="keywords" content="二区二区九九,九九二区,二区九九社区">
+<link rel="canonical" href="https://www.erqu999.example/">
+<meta property="og:title" content="二区二区九九_九九二区社区指南_二区九九生活资讯">
+<meta property="og:description" content="二区二区九九官方站点，提供九九二区社区指南、生活服务资讯与活动速览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#12576b;
+  --brand-dark:#0c3b4a;
+  --brand-soft:#e4f0f3;
+  --accent:#c9532f;
+  --accent-soft:#fbe9e2;
+  --ink:#16262c;
+  --ink-soft:#4c6169;
+  --line:#d3e0e4;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,87,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:1px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,#1c7a8e);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#dceff4;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b04524;transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,83,47,.35);text-decoration:none;color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;}
+.hero-figure{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:.9rem;backdrop-filter:blur(4px);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.85rem;color:#d6e9ee;margin-top:.6rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem;}
+.stat strong{display:block;font-size:1.45rem;color:#fff;}
+.stat span{font-size:.85rem;color:#cfe6ec;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.18s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem 1rem;font-weight:700;cursor:pointer;}
+.filter-count{font-size:.88rem;color:var(--ink-soft);}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a8c6ce;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem;}
+.pill{font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .55rem;border-radius:999px;}
+.actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:.28rem .65rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a63f1c;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* tips grid */
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.tip{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem 1.2rem;}
+.tip .num{font-size:1.8rem;font-weight:800;color:var(--brand-soft);-webkit-text-stroke:1px var(--brand);line-height:1;}
+.tip h3{margin:.6rem 0 .4rem;}
+.tip p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* two-col about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split img{aspect-ratio:3/2;object-fit:cover;}
+.split .body p{color:var(--ink-soft);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink);}
+.checklist li::before{
+  content:"✓";color:var(--brand);font-weight:900;flex:none;margin-top:1px;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .mark{color:var(--accent);font-size:1.2rem;transition:transform .2s ease;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* copy bar */
+.copybar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--brand-soft);border:1px solid #bcd8df;border-radius:var(--radius);
+  padding:1.1rem 1.2rem;margin-top:1.6rem;
+}
+.copybar strong{color:var(--brand-dark);}
+.copybar .btn-primary{padding:.55rem 1.1rem;}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe3e8;padding:2.6rem 0 1.6rem;margin-top:.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#cfe3e8;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#9fc2ca;text-align:center;}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,87,107,.35);opacity:0;pointer-events:none;transition:.25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem 0;
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem 1.2rem;border-radius:0;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-body p{font-size:.95rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">二区<span>二区</span>九九</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home" class="active">首页</a>
+      <a href="#guide">社区指南</a>
+      <a href="#life">生活资讯</a>
+      <a href="#tips">实用贴士</a>
+      <a href="#about">关于我们</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>二区二区九九 · 九九二区生活服务指南</h1>
+          <p class="lead">二区二区九九是由本地居民共同维护的社区信息平台，聚焦九九二区的日常服务、活动安排与生活经验，把分散在街巷里的信息整理成一份随时可查的指南。</p>
+          <div class="hero-actions">
+            <a href="#guide" class="btn btn-primary">查看分类指南</a>
+            <a href="#life" class="btn btn-ghost">最新生活资讯</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=70" alt="二区二区九九社区街区清晨景象，居民正在街道上散步" loading="lazy">
+          <figcaption>二区九九街区实景 · 清晨时段</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>128</strong><span>已收录服务点</span></div>
+        <div class="stat"><strong>46</strong><span>本季活动公告</span></div>
+        <div class="stat"><strong>12</strong><span>九类生活主题</span></div>
+        <div class="stat"><strong>4.8</strong><span>居民内容满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE / 筛选 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">分类指南</span>
+        <h2>二区九九服务点分类速查</h2>
+        <p>按主题筛选，快速定位九九二区内的便民设施、活动场地与生活服务。搜索框支持实时过滤，输入地点或服务名称即可。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="便民" aria-pressed="false">便民服务</button>
+        <button class="tag" data-filter="活动" aria-pressed="false">社区活动</button>
+        <button class="tag" data-filter="亲子" aria-pressed="false">亲子课堂</button>
+        <button class="tag" data-filter="健康" aria-pressed="false">健康关怀</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索服务点、活动或地名" aria-label="搜索九九二区内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">当前显示 6 条内容</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-cat="便民" data-keywords="便民服务站 周末 共享工具 二区九九">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="二区九九便民服务站内的共享工具墙与登记台" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>九九便民服务站</h3>
+            <p>提供共享工具箱、雨具借用与快递代收，每周六上午集中办理登记，适合二区二区九九居民就近使用。</p>
+            <div class="card-meta">
+              <span class="pill">便民</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="32">♡ <span>32</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-keywords="邻里市集 秋季 手作 九九二区活动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="九九二区邻里市集摊位，摆放着手作面包与蔬果" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>九九邻里手作市集</h3>
+            <p>每季一次的邻里市集，手作摊位、旧物交换与邻里茶摊同时开放，报名通道在活动前两周开启。</p>
+            <div class="card-meta">
+              <span class="pill">活动</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="48">♡ <span>48</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子" data-keywords="亲子绘本 阅读角 周末课堂 二区九九">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="二区九九亲子阅读角，家长与孩子一起翻看绘本" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>九九亲子绘本角</h3>
+            <p>面向学龄前儿童的低龄绘本共读空间，周末两场，每场限 15 组家庭，需提前在服务站登记。</p>
+            <div class="card-meta">
+              <span class="pill">亲子</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="27">♡ <span>27</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="健康" data-keywords="健康小屋 免费检测 血压 九九二区健康">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=700&q=70" alt="九九二区健康小屋内的血压测量与健康咨询场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>九九健康小屋</h3>
+            <p>每周三开放基础体征测量与慢病咨询，配备血压、血糖检测设备，二区九九长者优先安排。</p>
+            <div class="card-meta">
+              <span class="pill">健康</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="39">♡ <span>39</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="便民" data-keywords="维修 灯箱 雨棚 报修 地方服务点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="九九二区公共照明灯箱与雨棚报修巡检场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>公共照明与雨棚报修</h3>
+            <p>集中受理阶梯灯、雨棚、公告牌等公共设施的报修，提交后 48 小时内回执，紧急情况当日响应。</p>
+            <div class="card-meta">
+              <span class="pill">便民</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="18">♡ <span>18</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-keywords="夜跑 健身 场地 二区九九百步夜跑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502904550040-7534597429ae?auto=format&fit=crop&w=700&q=70" alt="九九二区夜跑队伍沿环形步道跑步的傍晚场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>九九百步夜跑计划</h3>
+            <p>每周二、五晚间沿环形步道集合夜跑，配速自由组，二区二区九九居民可现场参与，无需报名。</p>
+            <div class="card-meta">
+              <span class="pill">活动</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-likes="61">♡ <span>61</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="copybar">
+        <strong>发现有用的内容？把页面链接分享给邻居</strong>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section class="alt" id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">生活资讯</span>
+        <h2>九九二区本季动态速览</h2>
+        <p>以下信息由二区九九信息组按时间顺序整理，涵盖设施开放、活动排期与季节提示，内容保持简洁可核对。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=70" alt="二区九九社区中心建筑外立面与入口广场" loading="lazy">
+        </figure>
+        <div class="body">
+          <h3>冬季公共空间开放时间微调</h3>
+          <p>十二月至一月，九九二区的社区中心与阅读角提前至 17:30 闭馆，夜跑计划不受影响。工作人员表示，调整主要为了配合晚间照明维护与场地清扫。</p>
+          <p>健康小屋在原定周三开放基础上，增加每月最后一个周六的半天时段，方便平日工作繁忙的居民。二区二区九九社区内的共享工具借用登记也同步延后一小时结束。</p>
+          <ul class="checklist">
+            <li>社区中心：08:30–17:30，周一闭馆维护</li>
+            <li>阅读角：周三至周日，上午与下午各一场</li>
+            <li>健康小屋：每周三全天，每月末周六半天</li>
+            <li>便民服务站：周末照常，登记台 09:00 开始</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">实用贴士</span>
+        <h2>居住在九九二区需要知道的四件事</h2>
+        <p>这些经验来自长期使用二区二区九九服务的居民，覆盖报修、活动报名、资源借用与邻里沟通。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <div class="num">01</div>
+          <h3>报修先拍后填</h3>
+          <p>提交公共设施报修时，附上位置照片与门牌编号，处理速度明显更快。夜间照明问题可标注具体灯箱编号，值班人员会优先排查线路。</p>
+        </div>
+        <div class="tip">
+          <div class="num">02</div>
+          <h3>活动提前两周看公告</h3>
+          <p>九九二区的亲子课堂与手作市集名额有限，公告通常在活动前两周发布。二区九九居民在报名页面填写真实联系方式，便于临时改期通知。</p>
+        </div>
+        <div class="tip">
+          <div class="num">03</div>
+          <h3>借用工具当日归还</h3>
+          <p>共享工具箱里的小型工具按日借用，归还时清洁到位可减少登记耗时。遇到电动工具故障，请直接交给服务站而不自行拆解。</p>
+        </div>
+        <div class="tip">
+          <div class="num">04</div>
+          <h3>邻里信息以公告为准</h3>
+          <p>涉及场地调整、活动改期等消息，以二个渠道为准：社区公告牌与二区二区九九页面的更新区域。转发时保留原始时间，避免信息走样。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>二区二区九九是怎样维护的</h2>
+        <p>我们不是官方发布单位，而是由本地居民组成的信息协作小组，负责采集、核对与整理九九二区的公开信息。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>信息采集</h3>
+            <p>每周由志愿者走访社区中心、服务站与活动场地，记录开放时间、服务范围与排期变化，形成基础条目。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>交叉核对</h3>
+            <p>条目经两名成员分别核对后再上线，涉及时间与地点变更的信息，以现场公示与公告牌为最终依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>居民反馈</h3>
+            <p>页面内容可随时反馈纠错，二区九九的更正通常在 24 小时内完成，并在条目末尾注明更新时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于九九二区的高频疑问</h2>
+        <p>点击问题即可展开答案，内容随社区公告同步更新。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二区二区九九是官方机构吗？ <span class="mark">＋</span></button>
+          <div class="faq-a"><p>不是。二区二区九九是居民自发组织的信息协作小组，整理公开可查的九九二区生活服务信息，不代表任何管理机构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动报名需要收费吗？ <span class="mark">＋</span></button>
+          <div class="faq-a"><p>九九二区的社区活动与亲子课堂均为免费开放，部分手作市集的材料包由摊主自行定价，报名页面会提前标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现信息有误如何更正？ <span class="mark">＋</span></button>
+          <div class="faq-a"><p>可在页面任意条目的反馈入口提交纠错，注明条目名称与正确内容，信息组核实后会在 24 小时内更新并标注修改时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">共享工具可以外借给非本区居民吗？ <span class="mark">＋</span></button>
+          <div class="faq-a"><p>原则上优先服务二区二区九九居民。临时借用可由本区居民代为登记，登记时需填写实际使用人联系信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">健康小屋的检测结果能作诊断依据吗？ <span class="mark">＋</span></button>
+          <div class="faq-a"><p>健康小屋仅提供基础体征测量与健康咨询，结果用于日常参考，不能替代医疗机构的正式诊断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>二区二区九九</h3>
+        <p>由本地居民共同整理的九九二区生活服务指南，持续更新服务点、活动排期与实用经验，愿每一位邻居都能少走弯路。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#guide">社区指南</a></li>
+          <li><a href="#life">生活资讯</a></li>
+          <li><a href="#tips">实用贴士</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li>便民服务点与共享工具</li>
+          <li>社区活动与夜间健身</li>
+          <li>亲子课堂与阅读空间</li>
+          <li>健康关怀与体征测量</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 二区二区九九 · 九九二区生活服务指南 · 内容最后更新于 2026 年 12 月 24 日</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"二区二区九九",
+  "alternateName":"九九二区生活服务指南",
+  "url":"https://www.erqu999.example/",
+  "description":"二区二区九九官方站点，提供九九二区社区指南、生活服务资讯与活动速览。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-24",
+  "publisher":{
+    "@type":"Organization",
+    "name":"二区二区九九信息协作小组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* 标签 + 搜索筛选 */
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var filterCount=document.getElementById('filterCount');
+  var emptyEl=null;
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okQuery=(!q||kw.indexOf(q)>-1);
+      var show=okCat&&okQuery;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    filterCount.textContent='当前显示 '+shown+' 条内容';
+    if(shown===0){
+      if(!emptyEl){
+        emptyEl=document.createElement('p');
+        emptyEl.className='empty';
+        emptyEl.textContent='没有找到匹配的九九二区内容，请尝试更换关键词，例如「便民」「亲子」或「健康」。';
+        document.getElementById('cardList').appendChild(emptyEl);
+      }
+      emptyEl.style.display='';
+    }else if(emptyEl){
+      emptyEl.style.display='none';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      span.textContent=liked?base+1:base;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已为这条内容点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入你的收藏清单':'已从收藏清单移除');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给邻居吧');
+      },function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快分享给邻居吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=q.nextElementSibling;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['home','guide','life','tips','about','faq'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var active='home';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos)active=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+active);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
